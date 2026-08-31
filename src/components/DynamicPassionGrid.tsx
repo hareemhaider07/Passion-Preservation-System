@@ -16,7 +16,7 @@ interface Passion {
 
 interface DynamicPassionGridProps {
   passions: Passion[];
-  onLogEngagement: (id: number, satisfactionLevel: number) => Promise<void>;
+  onLogEngagement: (id: number, satisfactionLevel: number, durationMinutes: number) => Promise<void>;
   onRemovePassion: (id: number) => Promise<void>;
 }
 

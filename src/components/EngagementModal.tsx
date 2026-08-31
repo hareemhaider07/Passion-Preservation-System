@@ -9,7 +9,7 @@ interface Passion {
 interface EngagementModalProps {
   passion: Passion;
   onClose: () => void;
-  onSubmit: (satisfactionLevel: number) => void;
+  onSubmit: (satisfactionLevel: number, durationMinutes: number) => void;
 }
 
 export function EngagementModal({ passion, onClose, onSubmit }: EngagementModalProps) {
@@ -20,7 +20,7 @@ export function EngagementModal({ passion, onClose, onSubmit }: EngagementModalP
     if (satisfaction !== null) {
       // Calculate satisfaction impact: high satisfaction = more health boost
       const impact = Math.round((satisfaction / 100) * 20); // 0-20 points
-      onSubmit(impact);
+      onSubmit(impact, duration);
     }
   };
 

@@ -74,6 +74,7 @@ export interface Database {
           user_id: string
           logged_at: string
           satisfaction_level: number
+          duration_minutes: number
           notes: string | null
         }
         Insert: {
@@ -82,6 +83,7 @@ export interface Database {
           user_id: string
           logged_at?: string
           satisfaction_level: number
+          duration_minutes?: number
           notes?: string | null
         }
         Update: {
@@ -90,6 +92,7 @@ export interface Database {
           user_id?: string
           logged_at?: string
           satisfaction_level?: number
+          duration_minutes?: number
           notes?: string | null
         }
       }
